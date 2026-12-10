@@ -2,3 +2,13 @@ title: Legislação Brasileira
 description: Legislação brasileira estruturada em Markdown (fork de ctresb/leis).
 plugins:
   - jekyll-sitemap
+exclude:
+  - estaduais
+  - municipais
+  - federal
+  - jurisprudencia
+  - tratados
+  - reguladores
+  - fonte
+  - _fonte
+  - scripts
